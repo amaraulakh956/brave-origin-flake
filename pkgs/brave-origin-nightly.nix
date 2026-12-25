@@ -6,11 +6,11 @@
 
 stdenv.mkDerivation rec {
   pname = "brave-origin-nightly";
-  version = "1.104.21";
+  version = "1.104.25";
 
   src = fetchurl {
     url = "https://github.com/brave/brave-browser/releases/download/v${version}/${pname}_${version}_amd64.deb";
-    sha256 = "0vw32dvx5nfwnb811vyhk1lh52nr3l5kp49ahv7hkpi9hkiiaikx";
+    sha256 = "077b0gv1rq3y7kl6rz27jkq58hr7vycpb61hd504r0q8q2sfs201";
   };
 
   nativeBuildInputs = [ dpkg autoPatchelfHook wrapGAppsHook3 ];
